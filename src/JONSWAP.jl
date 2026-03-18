@@ -29,6 +29,18 @@ function jonswap(f, wave::SeaState)
 end
 
 
+function plot_seastate(wave::SeaState)
+    f = 0.01:0.01:1
+    S = jonswap(f, wave)
+
+    S_max = argmax(S)
+    f_max = f[S_max]
+
+    plot(f, S, xlabel="Frequency (Hz)", ylabel="S_nn(f) (m^2/Hz)", title="JONSWAP Spectrum")
+    vline!(f, [f_max], label="Peak at f = $(round(f_max, digits=2)) Hz", color=:red, linestyle=:dash)
+end
+
+
 # wave1 = SeaState(1, 4.0, 6.0)
 
 # freq = 0.01:0.01:3   

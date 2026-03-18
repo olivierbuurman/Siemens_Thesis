@@ -18,15 +18,6 @@ println(typeof(df))
 
 
 ## Include main code
-# println(column_names)
-println(column_names[20])
-println("Size of dataset:")
-
-println("Type of df: ", typeof(df))
-println(size(df))
-
-# println(df[:, 20])
-
 d_f = 0.1
 d_t = 0.1
 
@@ -60,4 +51,4 @@ end
 
 plot(T_list, c_t, xlabel="T (s)", ylabel="Count", title="Count of T values")
 
-plot(freq, c, xlabel="Frequency (Hz)", ylabel="Count", title="Count of frequency values")
+# plot(freq, c, xlabel="Frequency (Hz)", ylabel="Count", title="Count of frequency values")
